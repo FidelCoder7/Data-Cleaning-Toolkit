@@ -145,3 +145,17 @@ Final Records: 283
 * Unit testing
 * Multiple file format support
 * Command-line interface
+
+## Screenshots
+
+## Raw-data
+
+![Raw-data](screenshots/raw_data.png)
+
+## Clean-data
+
+![Clean-Data](screenshots/clean-data.png)
+
+## Terminal-output
+
+![Raw-output](screenshots/terminal-output.png)
