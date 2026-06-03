@@ -1,0 +1,8 @@
+DATA CLEANING REPORT
+
+Original Records: 520
+Duplicates Removed: 20
+Invalid Emails Removed: 245
+Invalid Phones Removed: 185
+Missing Ages Filled: 35
+Final Records: 70
