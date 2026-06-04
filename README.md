@@ -156,6 +156,6 @@ Final Records: 283
 
 ![Clean-Data](screenshots/clean-data.png)
 
-## Terminal-output
+## Terminal-output.
 
 ![Raw-output](screenshots/terminal-output.png)
